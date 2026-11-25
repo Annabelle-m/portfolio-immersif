@@ -115,3 +115,9 @@ New technologies were added with a neutral description only (no level or project
 
 - **PostgreSQL** (marked as used at work) and **DBeaver** added to the Databases city. The Las Vegas billboards list PostgreSQL too.
 - The DBF Automobiles experience and the "Today" line of the About panel now mention JavaScript, MySQL and PostgreSQL, as on the CV.
+
+## v6.59: sharper on phones, shorter hall zoom
+
+- **Sharper 3D ride on touch devices.** The canvas now starts at up to 1.6 times the CSS pixel size (it was about 1.0). The adaptive resolution still lowers it when frames get slow, down to about 0.64 on a narrow screen (the minimum scale is now 0.4 on touch devices, 0.5 elsewhere). Desktop rendering is unchanged.
+- **New CV PDF**: the portfolio links now point to the Vercel address.
+- **Shorter entrance zoom** into the home hall on phones and touch devices: 1.6 s instead of 2.2 s.

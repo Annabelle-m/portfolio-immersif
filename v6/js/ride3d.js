@@ -232,9 +232,9 @@ const Ride3D = (() => {
     for (const f of snow) { const x = ((f[0] * W + time * 25 * f[2] - P.x * 40) % W + W) % W, y = ((f[1] + time * .1 * f[2] + P.s * .0004) % 1) * H; snowCtx.beginPath(); snowCtx.arc(x, y, 1.6 * f[2] * (W / 1400 + .6), 0, 6.3); snowCtx.fill(); }
   }
   const COARSE = matchMedia("(pointer: coarse)").matches, PERF = /[?&]perf/.test(location.search); let perfEl = null, perfT = 0;
-  let rscale = COARSE ? .8 : 1, slow = 0, fast = 0, ema = 16.7;   // v6.48 : échelle de résolution adaptative
+  let rscale = 1, slow = 0, fast = 0, ema = 16.7;   // v6.48 : échelle de résolution adaptative
   function resize() {
-    const r = canvas.getBoundingClientRect(), dpr = Math.max(.5, Math.min(window.devicePixelRatio || 1, r.width > 900 ? 1 : 1.25) * rscale);
+    const r = canvas.getBoundingClientRect(), dpr = Math.max(.5, Math.min(window.devicePixelRatio || 1, COARSE ? 1.6 : r.width > 900 ? 1 : 1.25) * rscale);   // v6.59 : plus net au tactile (1,6×), l'échelle baisse si ça rame
     canvas.width = Math.max(2, Math.round(r.width * dpr)); canvas.height = Math.max(2, Math.round(r.height * dpr));
     if (snowCv) { snowCv.width = canvas.width; snowCv.height = canvas.height; }
   }
@@ -247,7 +247,7 @@ const Ride3D = (() => {
     if (PERF) { if (!perfEl) { perfEl = document.createElement("div"); perfEl.style.cssText = "position:fixed;z-index:99;left:8px;top:70px;padding:4px 8px;background:#000c;color:#0f0;font:12px monospace;pointer-events:none"; document.body.appendChild(perfEl); }
       if (now - perfT > 500) { perfT = now; perfEl.textContent = Math.round(1000 / ema) + " fps · " + canvas.width + "×" + canvas.height + " · échelle " + rscale.toFixed(2); } }
     if (!fly && !(P.mode === "hall")) {   // rien n'est ajusté pendant les cinématiques
-      if (ema > 20) { if (++slow > 12 && rscale > .5) { rscale = Math.max(.5, rscale * .85); slow = 0; ema = 16.7; resize(); } } else slow = 0;
+      if (ema > 20) { const low = COARSE ? .4 : .5; if (++slow > 12 && rscale > low) { rscale = Math.max(low, rscale * .85); slow = 0; ema = 16.7; resize(); } } else slow = 0;
     }
     const raw = Math.min(.05, Math.max(.001, el / 1000 || dtS)); last = now;
     dtS += (raw - dtS) * .2; // pas de temps lissé : mouvement régulier même si une image arrive en retard

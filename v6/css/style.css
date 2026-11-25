@@ -955,3 +955,8 @@ html.lenis, html.lenis body { height: auto; }
 
 /* v6.53 : embranchements vers l'aéroport sur la carte (pointillés ronds, couleur du monde) */
 .mm-spoke { stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 7 4.5; opacity: 1; fill: none; filter: none; }
+
+/* v6.59 : zoom d'entrée dans le hall plus court sur téléphone */
+@media (max-width: 820px), (pointer: coarse) {
+  #home.entering .hall { animation-duration: 1.6s; }
+}
