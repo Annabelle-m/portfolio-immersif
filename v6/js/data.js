@@ -23,7 +23,7 @@ const UI = {
   fr: {
     departures: "Départs", time: "Heure", flight: "Vol", destination: "Destination", gate: "Porte", status: "Statut",
     onTime: "À l'heure", boarding: "Embarquement", from: "Bordeaux · BOD",
-    homeKicker: "Recherche alternance M1 / M2 · Dév. full-stack", homeTitle: "Ancienne agente de voyage,<br>future développeuse full-stack.",
+    homeKicker: "Recherche alternance M1 / M2 · Dév. full-stack", homeTitle: "Ancienne agent de voyage,<br>future développeuse full-stack.",
     homeLead: "Choisissez un vol sur le tableau. Chaque destination ouvre un monde à parcourir en scooter.",
     classic: "Version classique", immersive: "Version immersive", skip: "Passer", skipHint: "Échap pour passer",
     takeoff: "Décollage", cruise: "En vol", landing: "Atterrissage",
