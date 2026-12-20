@@ -291,11 +291,11 @@ const WORLDS = [
           fr: { kicker: "Brisbane · API et architecture", title: "Helpdesk",
             lead: "Une application de gestion de tickets de support, avec une API REST et une interface web.",
             items: [["Back end", "API Node.js, Express et TypeScript, base PostgreSQL, authentification JWT."], ["Architecture", "Clean Architecture, droits fondés sur un bitmask de permissions, e-mails et audit déclenchés par des événements."], ["Front end", "Interface React avec Vite."]],
-            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"] },
+            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"], links: [["GitHub", "https://github.com/Annabelle-m/helpdesk_api"]] },
           en: { kicker: "Brisbane · API and architecture", title: "Helpdesk",
             lead: "A support ticket management application, with a REST API and a web interface.",
             items: [["Back end", "Node.js, Express and TypeScript API, PostgreSQL database, JWT authentication."], ["Architecture", "Clean Architecture, permissions based on a bitmask, emails and audit triggered by events."], ["Front end", "React interface built with Vite."]],
-            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"] }
+            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"], links: [["GitHub", "https://github.com/Annabelle-m/helpdesk_api"]] }
         }
       },
       {
