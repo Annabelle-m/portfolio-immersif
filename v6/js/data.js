@@ -174,12 +174,12 @@ const WORLDS = [
         panel: {
           fr: { kicker: "Miami · Collins Avenue · Méthodes et outils", title: "Méthodes et outils",
             lead: "Ce qui entoure le code : versionner, tester, mettre en ligne, s'organiser.",
-            items: [["Git · GitHub · GitLab", "Chaque projet est versionné et publié."], ["Docker", "Conteneurisation des applications."], ["Tests et mise en ligne", "Premiers tests de bout en bout avec Playwright, déploiement sur Vercel."], ["Organisation", "Méthodes Agile / Scrum et Kanban, maquettes sur Figma, suivi sur Trello."], ["À creuser", "L'IA appliquée au développement, une piste pour le master."]],
-            tags: ["Git", "GitHub", "GitLab", "Docker", "Agile", "Scrum", "Playwright", "Vercel", "Figma"] },
+            items: [["Git · GitHub · GitLab", "Chaque projet est versionné et publié."], ["Docker", "Conteneurisation des applications."], ["Tests et mise en ligne", "Premiers tests de bout en bout avec Playwright, déploiement sur Vercel et sur Cloudflare (Workers, pour mon assistante IA Maia)."], ["Organisation", "Méthodes Agile / Scrum et Kanban, maquettes sur Figma, suivi sur Trello."], ["À creuser", "L'IA appliquée au développement, une piste pour le master."]],
+            tags: ["Git", "GitHub", "GitLab", "Docker", "Agile", "Scrum", "Playwright", "Vercel", "Cloudflare", "Figma"] },
           en: { kicker: "Miami · Collins Avenue · Methods and tools", title: "Methods and tools",
             lead: "What surrounds the code: versioning, testing, deploying, getting organised.",
-            items: [["Git · GitHub · GitLab", "Every project is versioned and published."], ["Docker", "Containerisation of applications."], ["Testing and deployment", "First end-to-end tests with Playwright, deployment on Vercel."], ["Organisation", "Agile / Scrum and Kanban, mock-ups in Figma, tracking in Trello."], ["Next to explore", "AI applied to software development, a track for my Master's."]],
-            tags: ["Git", "GitHub", "GitLab", "Docker", "Agile", "Scrum", "Playwright", "Vercel", "Figma"] }
+            items: [["Git · GitHub · GitLab", "Every project is versioned and published."], ["Docker", "Containerisation of applications."], ["Testing and deployment", "First end-to-end tests with Playwright, deployment on Vercel and on Cloudflare (Workers, for my AI assistant Maia)."], ["Organisation", "Agile / Scrum and Kanban, mock-ups in Figma, tracking in Trello."], ["Next to explore", "AI applied to software development, a track for my Master's."]],
+            tags: ["Git", "GitHub", "GitLab", "Docker", "Agile", "Scrum", "Playwright", "Vercel", "Cloudflare", "Figma"] }
         }
       }
     ]
