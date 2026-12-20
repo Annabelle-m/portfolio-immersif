@@ -262,53 +262,53 @@ const WORLDS = [
       {
         id: "sydney", amb: "sydney", name: "Sydney",
         panel: {
-          fr: { kicker: "Sydney · Application React", title: "Les Petites Trouvailles",
-            lead: "Une boutique de mode en ligne développée en React, déployée et testée.",
-            items: [["Catalogue", "Recherche, filtres par catégorie, prix et note, tri et pagination, à partir de l'API publique DummyJSON."], ["Parcours d'achat", "Fiches produit, avis clients, favoris et panier conservés d'une visite à l'autre, thème clair ou sombre."], ["Qualité", "Tests de bout en bout avec Playwright, navigation au clavier, mise en ligne sur Vercel."]],
-            tags: ["React", "React Router", "Vite", "API REST", "Playwright", "Vercel"], links: [["Voir le site", "https://les-petites-trouvailles-5u4p.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/React-LesPetitesTrouvailles"]] },
-          en: { kicker: "Sydney · React application", title: "Les Petites Trouvailles",
-            lead: "An online fashion storefront built with React, deployed and tested.",
-            items: [["Catalogue", "Search, filters by category, price and rating, sorting and pagination, using the public DummyJSON API."], ["Shopping flow", "Product pages, customer reviews, favourites and a cart kept between visits, light or dark theme."], ["Quality", "End-to-end tests with Playwright, keyboard navigation, deployed on Vercel."]],
-            tags: ["React", "React Router", "Vite", "REST API", "Playwright", "Vercel"], links: [["View the site", "https://les-petites-trouvailles-5u4p.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/React-LesPetitesTrouvailles"]] }
+          fr: { kicker: "Sydney · Extension de navigateur et IA", title: "MindBoard",
+            lead: "Une extension Chrome et Firefox pour la veille : elle enregistre des liens, les organise sur un tableau blanc et s'appuie sur des modèles de langage gratuits.",
+            items: [["Ce qu'elle fait", "Sauvegarde des pages web, résumés, cours et exercices générés par IA à partir de ses liens."], ["Technique", "API Node.js et TypeScript, base PostgreSQL, Docker Compose, modèles Groq, Gemini, Mistral et OpenRouter."], ["Ce que j'en retiens", "Brancher des modèles de langage dans une vraie application, avec une API et une base de données."]],
+            tags: ["Node.js", "TypeScript", "PostgreSQL", "LLM", "Docker"], links: [["GitHub", "https://github.com/Annabelle-m/mindboard"]] },
+          en: { kicker: "Sydney · Browser extension and AI", title: "MindBoard",
+            lead: "A Chrome and Firefox extension for staying up to date: it saves links, organises them on a whiteboard and relies on free language models.",
+            items: [["What it does", "Saves web pages, then generates summaries, courses and exercises with AI from your links."], ["Tech", "Node.js and TypeScript API, PostgreSQL database, Docker Compose, Groq, Gemini, Mistral and OpenRouter models."], ["What I learned", "Plugging language models into a real application, with an API and a database."]],
+            tags: ["Node.js", "TypeScript", "PostgreSQL", "LLM", "Docker"], links: [["GitHub", "https://github.com/Annabelle-m/mindboard"]] }
         }
       },
       {
         id: "melbourne", amb: "melbourne", name: "Melbourne",
         panel: {
-          fr: { kicker: "Melbourne · Projet de fin de formation", title: "MoovBiz Travel",
-            lead: "Une application Symfony pour organiser les déplacements professionnels. Mon ancien métier, version code.",
-            items: [["Ce qu'elle fait", "Réservations, budgets et entreprises, avec un tableau de bord et un espace d'administration."], ["Technique", "Symfony, entités Doctrine et migrations, base MySQL, gabarits Twig."], ["Démarche", "Maquettes Figma, modélisation Merise, méthode Agile. Projet de fin d'année du titre DWWM."]],
-            tags: ["Symfony", "PHP", "Doctrine", "MySQL", "Twig"], links: [["GitHub", "https://github.com/Annabelle-m/moovbiz-travel"]] },
-          en: { kicker: "Melbourne · Final training project", title: "MoovBiz Travel",
-            lead: "A Symfony application to organise business travel. My former job, rewritten in code.",
-            items: [["What it does", "Bookings, budgets and companies, with a dashboard and an admin area."], ["Tech", "Symfony, Doctrine entities and migrations, MySQL database, Twig templates."], ["Approach", "Figma mock-ups, Merise data modelling, Agile method. Final project of my web developer diploma (DWWM)."]],
-            tags: ["Symfony", "PHP", "Doctrine", "MySQL", "Twig"], links: [["GitHub", "https://github.com/Annabelle-m/moovbiz-travel"]] }
+          fr: { kicker: "Melbourne · Application full-stack et IA", title: "Mon Dressing",
+            lead: "Un styliste personnel gratuit basé sur l'IA : on numérise sa garde-robe en photos et l'application compose des tenues avec les vêtements que l'on possède.",
+            items: [["Ce qu'elle fait", "L'IA détecte la catégorie, les couleurs et la saison de chaque vêtement, génère des tenues et propose un chat avec un styliste IA."], ["Technique", "React, API FastAPI, base Supabase et IA multimodale Gemini."], ["Usage", "Application web pensée pour le mobile, installable comme une PWA."]],
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["Voir le site", "https://mondressing-seven.vercel.app"]] },
+          en: { kicker: "Melbourne · Full-stack and AI application", title: "Mon Dressing",
+            lead: "A free AI-powered personal stylist: you scan your wardrobe from photos and the app builds outfits from the clothes you own.",
+            items: [["What it does", "AI detects each garment's category, colours and season, generates outfits and offers a chat with an AI stylist."], ["Tech", "React, FastAPI API, Supabase database and Gemini multimodal AI."], ["Use", "A mobile-first web app, installable as a PWA."]],
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["View the site", "https://mondressing-seven.vercel.app"]] }
         }
       },
       {
         id: "brisbane", amb: "brisbane", name: "Brisbane",
         panel: {
-          fr: { kicker: "Brisbane · PHP sans framework", title: "Kanbanio",
-            lead: "Un gestionnaire de tâches façon Kanban, écrit en PHP natif et MySQL, du back-end à l'interface.",
-            items: [["Fonctionnalités", "Tableaux par projet, tâches à faire, en cours ou terminées, étiquettes et dates d'échéance."], ["Comptes", "Inscription, connexion et réinitialisation du mot de passe par e-mail."], ["Ce que j'en retiens", "Structurer une application complète sans framework, avec sessions et base relationnelle."]],
-            tags: ["PHP", "MySQL", "JavaScript", "PHPMailer"], links: [["GitHub", "https://github.com/Annabelle-m/PHP-kanbanio"]] },
-          en: { kicker: "Brisbane · Framework-free PHP", title: "Kanbanio",
-            lead: "A Kanban-style task manager written in plain PHP and MySQL, from back end to interface.",
-            items: [["Features", "Boards per project, tasks to do, doing or done, tags and due dates."], ["Accounts", "Sign-up, login and password reset by email."], ["What I learned", "Structuring a complete application without a framework, with sessions and a relational database."]],
-            tags: ["PHP", "MySQL", "JavaScript", "PHPMailer"], links: [["GitHub", "https://github.com/Annabelle-m/PHP-kanbanio"]] }
+          fr: { kicker: "Brisbane · API et architecture", title: "Helpdesk",
+            lead: "Une application de gestion de tickets de support, avec une API REST et une interface web.",
+            items: [["Back end", "API Node.js, Express et TypeScript, base PostgreSQL, authentification JWT."], ["Architecture", "Clean Architecture, droits fondés sur un bitmask de permissions, e-mails et audit déclenchés par des événements."], ["Front end", "Interface React avec Vite."]],
+            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"] },
+          en: { kicker: "Brisbane · API and architecture", title: "Helpdesk",
+            lead: "A support ticket management application, with a REST API and a web interface.",
+            items: [["Back end", "Node.js, Express and TypeScript API, PostgreSQL database, JWT authentication."], ["Architecture", "Clean Architecture, permissions based on a bitmask, emails and audit triggered by events."], ["Front end", "React interface built with Vite."]],
+            tags: ["React", "Node.js", "TypeScript", "PostgreSQL", "JWT", "Clean Architecture"] }
         }
       },
       {
         id: "goldcoast", amb: "goldcoast", name: "Gold Coast",
         panel: {
-          fr: { kicker: "Gold Coast · Bachelor, front-end React", title: "Ma bibliothèque",
-            lead: "Une série d'exercices React menés en Bachelor : une application qui cherche des livres et affiche leurs fiches.",
-            items: [["React", "Composants, props et listes, puis état et effets."], ["API", "Recherche de livres avec l'API Google Books."], ["Routage", "Pages et fiches détaillées avec React Router."]],
-            tags: ["React", "Vite", "React Router", "API"], links: [["GitHub", "https://github.com/Annabelle-m/B3-frontend-react"]] },
-          en: { kicker: "Gold Coast · Bachelor's, React front end", title: "My library",
-            lead: "A series of React exercises from my Bachelor's: an application that searches for books and shows their details.",
-            items: [["React", "Components, props and lists, then state and effects."], ["API", "Book search with the Google Books API."], ["Routing", "Pages and detail views with React Router."]],
-            tags: ["React", "Vite", "React Router", "API"], links: [["GitHub", "https://github.com/Annabelle-m/B3-frontend-react"]] }
+          fr: { kicker: "Gold Coast · Projet de fin de formation", title: "MoovBiz Travel",
+            lead: "Une application Symfony pour organiser les déplacements professionnels. Mon ancien métier, version code.",
+            items: [["Ce qu'elle fait", "Les collaborateurs demandent des vols, les administrateurs les valident, avec un budget suivi par collaborateur et des notifications par e-mail."], ["Technique", "PHP 8, Symfony 6.4, Doctrine, Twig, MySQL et tests PHPUnit."], ["Démarche", "Maquettes Figma, modélisation Merise, méthode Agile. Projet de fin d'année du titre DWWM."]],
+            tags: ["Symfony", "PHP", "Doctrine", "MySQL", "Twig"], links: [["GitHub", "https://github.com/Annabelle-m/moovbiz-travel"]] },
+          en: { kicker: "Gold Coast · Final training project", title: "MoovBiz Travel",
+            lead: "A Symfony application to organise business travel. My former job, rewritten in code.",
+            items: [["What it does", "Employees request flights, admins approve them, with a budget tracked per employee and email notifications."], ["Tech", "PHP 8, Symfony 6.4, Doctrine, Twig, MySQL and PHPUnit tests."], ["Approach", "Figma mock-ups, Merise data modelling, Agile method. Final project of my web developer diploma (DWWM)."]],
+            tags: ["Symfony", "PHP", "Doctrine", "MySQL", "Twig"], links: [["GitHub", "https://github.com/Annabelle-m/moovbiz-travel"]] }
         }
       },
       {
