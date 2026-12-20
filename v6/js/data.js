@@ -278,11 +278,11 @@ const WORLDS = [
           fr: { kicker: "Melbourne · Application full-stack et IA", title: "Mon Dressing",
             lead: "Un styliste personnel gratuit basé sur l'IA : on numérise sa garde-robe en photos et l'application compose des tenues avec les vêtements que l'on possède.",
             items: [["Ce qu'elle fait", "L'IA détecte la catégorie, les couleurs et la saison de chaque vêtement, génère des tenues et propose un chat avec un styliste IA."], ["Technique", "React, API FastAPI, base Supabase et IA multimodale Gemini."], ["Usage", "Application web pensée pour le mobile, installable comme une PWA."]],
-            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["Voir le site", "https://mondressing-seven.vercel.app"]] },
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["Voir le site", "https://mondressing-seven.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] },
           en: { kicker: "Melbourne · Full-stack and AI application", title: "Mon Dressing",
             lead: "A free AI-powered personal stylist: you scan your wardrobe from photos and the app builds outfits from the clothes you own.",
             items: [["What it does", "AI detects each garment's category, colours and season, generates outfits and offers a chat with an AI stylist."], ["Tech", "React, FastAPI API, Supabase database and Gemini multimodal AI."], ["Use", "A mobile-first web app, installable as a PWA."]],
-            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["View the site", "https://mondressing-seven.vercel.app"]] }
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["View the site", "https://mondressing-seven.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] }
         }
       },
       {
@@ -317,11 +317,11 @@ const WORLDS = [
           fr: { kicker: "Uluru · Projet personnel", title: "Ce portfolio",
             lead: "Un portfolio-jeu qui relie mon ancien métier au nouveau. J'ai passé un an en Australie en PVT : il fallait bien un détour par ici.",
             items: [["Technique", "JavaScript sans framework, moteur 3D en WebGL écrit pour l'occasion, contenu bilingue piloté par les données."], ["Idée", "Chaque pays du tableau des départs est une section de mon CV."]],
-            tags: ["JavaScript", "WebGL", "i18n", "UX"], links: [["GitHub", "https://github.com/Annabelle-m"]] },
+            tags: ["JavaScript", "WebGL", "i18n", "UX"], links: [["GitHub", "https://github.com/Annabelle-m/portfolio-immersif"]] },
           en: { kicker: "Uluru · Personal project", title: "This portfolio",
             lead: "A game-like portfolio linking my former job to my new one. I spent a year in Australia on a working holiday visa, so a detour here felt right.",
             items: [["Tech", "Framework-free JavaScript, a WebGL 3D engine written for the occasion, data-driven bilingual content."], ["Idea", "Each country on the departures board is a section of my CV."]],
-            tags: ["JavaScript", "WebGL", "i18n", "UX"], links: [["GitHub", "https://github.com/Annabelle-m"]] }
+            tags: ["JavaScript", "WebGL", "i18n", "UX"], links: [["GitHub", "https://github.com/Annabelle-m/portfolio-immersif"]] }
         }
       }
     ]
