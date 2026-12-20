@@ -278,11 +278,11 @@ const WORLDS = [
           fr: { kicker: "Melbourne · Application full-stack et IA", title: "Mon Dressing",
             lead: "Un styliste personnel gratuit basé sur l'IA : on numérise sa garde-robe en photos et l'application compose des tenues avec les vêtements que l'on possède.",
             items: [["Ce qu'elle fait", "L'IA détecte la catégorie, les couleurs et la saison de chaque vêtement, génère des tenues et propose un chat avec un styliste IA."], ["Technique", "React, API FastAPI, base Supabase et IA multimodale Gemini."], ["Usage", "Application web pensée pour le mobile, installable comme une PWA."]],
-            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["Voir le site", "https://mondressing-seven.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] },
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] },
           en: { kicker: "Melbourne · Full-stack and AI application", title: "Mon Dressing",
             lead: "A free AI-powered personal stylist: you scan your wardrobe from photos and the app builds outfits from the clothes you own.",
             items: [["What it does", "AI detects each garment's category, colours and season, generates outfits and offers a chat with an AI stylist."], ["Tech", "React, FastAPI API, Supabase database and Gemini multimodal AI."], ["Use", "A mobile-first web app, installable as a PWA."]],
-            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["View the site", "https://mondressing-seven.vercel.app"], ["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] }
+            tags: ["React", "FastAPI", "Supabase", "Gemini", "PWA"], links: [["GitHub", "https://github.com/Annabelle-m/mon_dressing"]] }
         }
       },
       {
